@@ -1,0 +1,159 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6
+,,,,,,
+,,,,,,
+,,,,,,
+,Greenhouse gas (GHG) accounting methodology,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,  Compilation bases,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,  Calculation methodologies,,,,
+,,Scope 1 & Scope 2 GHG emissions,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,Scope 3 GHG emissions,,,,
+,,,,,,
+,,,,,,
+,,Scope 3 GHG emissions categories relevant to CLP,,,,
+,,Scope 3 Category,,Relevance to CLP,,Calculation and emission factors
+,,,,,,
+,,"1: Purchased goods and services
+Emissions from the extraction, production and transportation of goods and services purchased or acquired",,"a) Products-related emissions relate to the upstream emissions of EnergyAustralia’s natural gas retail business, including the emissions from upstream gas production and transmission, and distribution leakage in the State pipeline systems.",,"• Assessed using the average-data method. The quantities of natural gas supplied are multiplied by State-based upstream emission factors to calculate the emissions.
+• Emission factors source: Australia’s National Greenhouse Accounts Report 2024"
+,,,,,,
+,,,,b) Non-products-related emissions relate to the upstream emissions of CLP’s purchased goods and services other than natural gas for retail business.,,"• Assessed using the spend-based method. Country-based World Input-Output 
+  Database (WIOD) factors are applied to the financial spend on the purchase of 
+  non-product-related goods and services.
+• Emission factors source: WIOD Release 2016"
+,,,,,,
+,,,,,,
+,,"2: Capital goods
+Emissions from the extraction, production and transportation of capital goods purchased or acquired",,"Relates to the upstream emissions of CLP’s purchased capital goods, mainly for infrastructure construction and facility upgrades.",,"• Assessed using the spend-based method. Country-based WIOD factors are 
+  applied to the financial spend on the purchase of capital goods.
+• Emission factors source: WIOD Release 2016"
+,,,,,,
+,,,,,,
+,,"3: Fuel- and energy-related activities
+Emissions related to the extraction, production and transportation of fuels and energy purchased or acquired",,Includes the upstream emissions of purchased fuels and electricity for CLP's power generation.,,"• Assessed using the average-data method.
+• Upstream emissions (Well-to-tank, WTT) of purchased fuels and electricity are 
+  calculated by using volumes of purchased fuels and electricity and country-based 
+  WTT emission factors, where available. Where such volumes are not available, 
+  the ratio of the WTT emission factor to direct emission factor for each fuel type is 
+  applied to the Scope 1 and Scope 2 emissions of the generation assets.
+• Emission factors source: Australia’s National Greenhouse Accounts Report 2024, 
+  and 2024 UK Government GHG Conversion Factors for Company Reporting"
+,,,,,,
+,,,,"Includes the direct emissions from the generation of purchased electricity that is sold to CLP's customers. 
+
+Includes the upstream emissions from the generation of purchased electricity that is sold to CLP's customers.",,"• Direct emissions and upstream emissions from the generation of purchased 
+  electricity that is sold to CLP's customers are assessed using the supplier-specific  
+  method. This involves using emissions data of generation assets whose capacity 
+  and energy are purchased by CLP to meet customer demand. The calculation 
+  multiplies the percentages of capacity and energy purchased by CLP with direct 
+  emissions and upstream emissions (WTT) of the generation assets.
+• Emissions from the generation of purchased electricity that is sold to CLP's 
+  customers also include the emissions from the net electricity purchased by 
+  EnergyAustralia from the Australian Energy Market Operator (AEMO). This has been 
+  assessed using the average-data method, which involves estimating emissions by  
+  using grid average emission factors, and is calculated through multiplying the net 
+  electricity purchased from AEMO with State-based emission factors. Starting from 
+  2024, the methodology is updated with the adoption of residual mix factor emission
+  factor defined by the Clean Energy Regulator.
+• Emission factors source: Australia’s National Greenhouse Accounts Report 2024, 
+  and 2024 UK Government GHG Conversion Factors for Company Reporting"
+,,,,,,
+,,"5: Waste generated 
+in operations
+Emissions from the disposal and treatment of waste generated",,Emissions from fuel ash and gypsum as both represent the most significant waste material generated.,,"• Assessed using the waste-type specific method based on waste produced by type. 
+• Calculated through applying emission factors to quantities of hazardous and non-hazardous solid and liquid waste and fuel ash and gypsum generated at CLP’s coal-fired power stations, considering the disposal method. 
+• Emission factors source: 2024 UK Government GHG Conversion Factors for 
+  Company Reporting"
+,,,,,,
+,,"6: Business travel
+Emissions from the transportation of employees for businessrelated activities",,Air travel is the most material source of emissions from business travel.,,"• Assessed using the distance-based method.
+• Air travel emissions for CLP’s operations in Hong Kong and Australia are directly 
+  calculated using flight distance by travel classes multiplied by corresponding 
+  emission factors. Emissions from the other regions of operations are calculated 
+  through financial spend on business travel.
+• Emission factors source: 2024 UK Government GHG Conversion Factors for 
+  Company Reporting and Exiobase - Monetary 3.8.2."
+,,,,,,
+,,"7: Employee commuting
+Emissions from the transportation of employees between their homes and their worksites",,"Relates to the emissions of CLP’s employees in commuting to offices and worksites. This typically includes emissions from automobile travel, bus travel, etc.",,"• Calculated through the number of CLP’s employees, estimated travel mode and 
+  average distance travelled by region.
+• Emission factors source: 2024 UK Government GHG Conversion Factors for 
+  Company Reporting"
+,,,,,,
+,,"11: Use of sold products
+Emissions from the enduse of products sold",,"Relates to the downstream emissions of EnergyAustralia’s natural gas retail business, including the emissions from the combustion of natural gas supplied to customers.",,"• Calculated through multiplying the quantities of natural gas supplied to customers
+  by State-based emission factors.
+• Emission factors source: Australia’s National Greenhouse Accounts Report 2024"
+,,,,,,
+,,,,,,
+,"The following categories were identified as not relevant to CLP, and hence not included in the Scope 3 emissions profile for reporting.",,,,,
+,,,,,,
+,,Scope 3 categories that are not considered relevant to CLP,,,,
+,,Scope 3 Category,,,,Explaination
+,,,,,,
+,,"4: Upstream transportation and distribution 
+Emissions from the transportation and distribution of purchased goods and services.",,,,The emissions are covered in Category 1 as the financial spend on transportation and distribution is embedded in the financial spend on purchased goods and services.
+,,,,,,
+,,"8: Upstream leased assets
+Emissions from the operation of assets leased by the reporting company, i.e. lessee.",,,,"CLP does not operate leased generation assets. The emissions of 
+leased offices are included in CLP’s Scope 2 emissions."
+,,,,,,
+,,"9: Downstream transportation and distribution
+Emissions from the transportation and distribution of products sold between operations and the end consumer, in vehicles and facilities not owned or controlled or paid for by the reporting company.",,,,"Electricity and gas are the main products of CLP. Transportation and 
+distribution of the products does not involve vehicles or facilities not 
+owned or controlled by the Group."
+,,,,,,
+,,"10: Processing of sold products
+Emissions from the processing of intermediate products sold by downstream companies, e.g. manufacturers.",,,,"With electricity and gas being CLP's main products, they are end products without a further processing requirement."
+,,,,,,
+,,"12: End-of-life treatment of sold products
+Emissions from the disposal and treatment of products sold at the end 
+of their life.",,,,"With electricity and gas being CLP's main products, there is no end-oflife treatment requirement."
+,,,,,,
+,,"13: Downstream leased assets
+Emissions from the operation of assets owned by the reporting company (lessor) and leased to other entities.",,,,Leasing is not a main business for CLP.
+,,,,,,
+,,"14: Franchises
+Emissions from the operation of franchises.",,,,CLP does not have any franchising business.
+,,,,,,
+,,"15. Investments
+Emissions from operation of investments.",,,,CLP reports Scope 3 emissions on an equity basis. This category applies to CLP only when an operational control basis is adopted and therefore does not apply.

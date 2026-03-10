@@ -1,0 +1,60 @@
+company,country,doc_type,period_start,period_end,year_label,fy_or_cy,source,file_name,file_path,pdf_text_ok,ocr_mode,has_page_numbers,language,notes,doc_id
+AGL,AU,annual,2021/7/1,2022/6/30,2022,FY,official site,AGL_2022_a.pdf,Australia/AGL/AGL_2022_a.pdf,Y,none,Y,English,,AU_AGL_2022_annual
+AGL,AU,assurance,2021/7/1,2022/6/30,2022,FY,official site,AGL_2022_assurance_statement.pdf,Australia/AGL/AGL_2022_assurance_statement.pdf,Y,none,Y,English,,AU_AGL_2022_assurance
+AGL,AU,annual,2022/7/1,2023/6/30,2023,FY,official site,AGL_2023_a.pdf,Australia/AGL/AGL_2023_a.pdf,Y,none,Y,English,,AU_AGL_2023_annual
+AGL,AU,assurance,2022/7/1,2023/6/30,2023,FY,official site,AGL_2023_assurance_statement.pdf,Australia/AGL/AGL_2023_assurance_statement.pdf,Y,none,Y,English,,AU_AGL_2023_assurance
+AGL,AU,annual,2023/7/1,2024/6/30,2024,FY,official site,AGL_2024_a.pdf,Australia/AGL/AGL_2024_a.pdf,Y,none,Y,English,,AU_AGL_2024_annual
+AGL,AU,assurance,2023/7/1,2024/6/30,2024,FY,official site,AGL_2024_assurance_statement.pdf,Australia/AGL/AGL_2024_assurance_statement.pdf,Y,none,Y,English,,AU_AGL_2024_assurance
+Origin,AU,annual,2021/7/1,2022/6/30,2022,FY,official site,Origin_2022_a.pdf,Australia/Origin/Origin_2022_a.pdf,Y,none,Y,English,,AU_Origin_2022_annual
+Origin,AU,assurance,2021/7/1,2022/6/30,2022,FY,official site,Origin_2022_assurance_statement.pdf,Australia/Origin/Origin_2022_assurance_statement.pdf,Y,none,Y,English,,AU_Origin_2022_assurance
+Origin,AU,sustainability,2021/7/1,2022/6/30,2022,FY,official site,Origin_2022_s.pdf,Australia/Origin/Origin_2022_s.pdf,Y,none,Y,English,,AU_Origin_2022_sustainability
+Origin,AU,annual,2022/7/1,2023/6/30,2023,FY,official site,Origin_2023_a.pdf,Australia/Origin/Origin_2023_a.pdf,Y,none,Y,English,,AU_Origin_2023_annual
+Origin,AU,assurance,2022/7/1,2023/6/30,2023,FY,official site,Origin_2023_assurance_statement.pdf,Australia/Origin/Origin_2023_assurance_statement.pdf,Y,none,Y,English,,AU_Origin_2023_assurance
+Origin,AU,sustainability,2022/7/1,2023/6/30,2023,FY,official site,Origin_2023_s.pdf,Australia/Origin/Origin_2023_s.pdf,Y,none,Y,English,,AU_Origin_2023_sustainability
+Origin,AU,annual,2023/7/1,2024/6/30,2024,FY,official site,Origin_2024_a.pdf,Australia/Origin/Origin_2024_a.pdf,Y,none,Y,English,,AU_Origin_2024_annual
+Origin,AU,assurance,2023/7/1,2024/6/30,2024,FY,official site,Origin_2024_assurance_statement.pdf,Australia/Origin/Origin_2024_assurance_statement.pdf,Y,none,Y,English,,AU_Origin_2024_assurance
+Origin,AU,sustainability,2023/7/1,2024/6/30,2024,FY,official site,Origin_2024_s.pdf,Australia/Origin/Origin_2024_s.pdf,Y,none,Y,English,,AU_Origin_2024_sustainability
+CLP,HK,annual,2022/1/1,2022/12/31,2022,FY,official site,CLP_2022_a.pdf,Hong_Kong/CLP/CLP_2022_a.pdf,Y,none,Y,English,,HK_CLP_2022_annual
+CLP,HK,assurance,2022/1/1,2022/12/31,2022,FY,official site,CLP_2022_assurance_statement.pdf,Hong_Kong/CLP/CLP_2022_assurance_statement.pdf,Y,none,Y,English,,HK_CLP_2022_assurance
+CLP,HK,index,2022/1/1,2022/12/31,2022,FY,official site,CLP_2022_ISSB_Climate_index.pdf,Hong_Kong/CLP/CLP_2022_ISSB_Climate_index.pdf,Y,none,Y,English,,HK_CLP_2022_issb_climate_index
+CLP,HK,index,2022/1/1,2022/12/31,2022,FY,official site,CLP_2022_SASB_index.pdf,Hong_Kong/CLP/CLP_2022_SASB_index.pdf,Y,none,Y,English,,HK_CLP_2022_sasb_index
+CLP,HK,sustainability,2022/1/1,2022/12/31,2022,FY,official site,CLP_2022_s.pdf,Hong_Kong/CLP/CLP_2022_s.pdf,Y,none,Y,English,,HK_CLP_2022_sustainability
+CLP,HK,tcfd,2022/1/1,2022/12/31,2022,FY,official site,CLP_2022_TCFD.pdf,Hong_Kong/CLP/CLP_2022_TCFD.pdf,Y,none,Y,English,,HK_CLP_2022_tcfd
+CLP,HK,annual,2023/1/1,2023/12/31,2023,FY,official site,CLP_2023_a.pdf,Hong_Kong/CLP/CLP_2023_a.pdf,Y,none,Y,English,,HK_CLP_2023_annual
+CLP,HK,assurance,2023/1/1,2023/12/31,2023,FY,official site,CLP_2023_assurance_statement.pdf,Hong_Kong/CLP/CLP_2023_assurance_statement.pdf,Y,none,Y,English,,HK_CLP_2023_assurance
+CLP,HK,index,2023/1/1,2023/12/31,2023,FY,official site,CLP_2023_IFRS_S2_index.pdf,Hong_Kong/CLP/CLP_2023_IFRS_S2_index.pdf,Y,none,Y,English,,HK_CLP_2023_ifrs_s2_index
+CLP,HK,index,2023/1/1,2023/12/31,2023,FY,official site,CLP_2023_SASB_index.pdf,Hong_Kong/CLP/CLP_2023_SASB_index.pdf,Y,none,Y,English,,HK_CLP_2023_sasb_index
+CLP,HK,sustainability,2023/1/1,2023/12/31,2023,FY,official site,CLP_2023_s.pdf,Hong_Kong/CLP/CLP_2023_s.pdf,Y,none,Y,English,,HK_CLP_2023_sustainability
+CLP,HK,annual,2024/1/1,2024/12/31,2024,FY,official site,CLP_2024_a.pdf,Hong_Kong/CLP/CLP_2024_a.pdf,Y,none,Y,English,,HK_CLP_2024_annual
+CLP,HK,assurance,2024/1/1,2024/12/31,2024,FY,official site,CLP_2024_assurance_statement.pdf,Hong_Kong/CLP/CLP_2024_assurance_statement.pdf,Y,none,Y,English,,HK_CLP_2024_assurance
+CLP,HK,databook,2024/1/1,2024/12/31,2024,FY,official site,CLP_2024_databook.xlsx,Hong_Kong/CLP/CLP_2024_databook.xlsx,NA,none,NA,English,,HK_CLP_2024_databook
+CLP,HK,index,2024/1/1,2024/12/31,2024,FY,official site,CLP_2024_HKFRS_S2_SASB_index.pdf,Hong_Kong/CLP/CLP_2024_HKFRS_S2_SASB_index.pdf,Y,none,Y,English,,HK_CLP_2024_hkfrs_s2_sasb_index
+CLP,HK,index,2024/1/1,2024/12/31,2024,FY,official site,CLP_2024_HKFRS_S2_index.pdf,Hong_Kong/CLP/CLP_2024_HKFRS_S2_index.pdf,Y,none,Y,English,,HK_CLP_2024_hkfrs_s2_index
+CLP,HK,sustainability,2024/1/1,2024/12/31,2024,FY,official site,CLP_2024_s.pdf,Hong_Kong/CLP/CLP_2024_s.pdf,Y,none,Y,English,,HK_CLP_2024_sustainability
+HKEI,HK,annual,2022/1/1,2022/12/31,2022,FY,official site,HKEI_2022_a.pdf,Hong_Kong/HKEI/HKEI_2022_a.pdf,Y,none,Y,English,,HK_HKEI_2022_annual
+HKEI,HK,sustainability,2022/1/1,2022/12/31,2022,FY,official site,HKEI_2022_s.pdf,Hong_Kong/HKEI/HKEI_2022_s.pdf,Y,none,Y,English,,HK_HKEI_2022_sustainability
+HKEI,HK,verification,2022/1/1,2022/12/31,2022,FY,official site,HKEI_2022_verification_statement.pdf,Hong_Kong/HKEI/HKEI_2022_verification_statement.pdf,N,full,Y,English,,HK_HKEI_2022_verification
+HKEI,HK,annual,2023/1/1,2023/12/31,2023,FY,official site,HKEI_2023_a.pdf,Hong_Kong/HKEI/HKEI_2023_a.pdf,Y,none,Y,English,,HK_HKEI_2023_annual
+HKEI,HK,sustainability,2023/1/1,2023/12/31,2023,FY,official site,HKEI_2023_s.pdf,Hong_Kong/HKEI/HKEI_2023_s.pdf,Y,none,Y,English,,HK_HKEI_2023_sustainability
+HKEI,HK,verification,2023/1/1,2023/12/31,2023,FY,official site,HKEI_2023_verification_statement.pdf,Hong_Kong/HKEI/HKEI_2023_verification_statement.pdf,Y,none,Y,English,,HK_HKEI_2023_verification
+HKEI,HK,annual,2024/1/1,2024/12/31,2024,FY,official site,HKEI_2024_a.pdf,Hong_Kong/HKEI/HKEI_2024_a.pdf,Y,none,Y,English,,HK_HKEI_2024_annual
+HKEI,HK,sustainability,2024/1/1,2024/12/31,2024,FY,official site,HKEI_2024_s.pdf,Hong_Kong/HKEI/HKEI_2024_s.pdf,Y,none,Y,English,,HK_HKEI_2024_sustainability
+HKEI,HK,verification,2024/1/1,2024/12/31,2024,FY,official site,HKEI_2024_verification_statement.pdf,Hong_Kong/HKEI/HKEI_2024_verification_statement.pdf,Y,none,Y,English,,HK_HKEI_2024_verification
+HKEI,HK,tcfd,,,,FY,official site,HKEI_TCFD.pdf,Hong_Kong/HKEI/HKEI_TCFD.pdf,Y,none,Y,English,Standalone TCFD-aligned disclosures (no explicit reporting year); use as supplementary evidence only,HK_HKEI_tcfd
+Keppel,SG,annual,2022/1/1,2022/12/31,2022,FY,official site,Keppel_2022_a.pdf,Singapore/Keppel/Keppel_2022_a.pdf,Y,none,Y,English,,SG_Keppel_2022_annual
+Keppel,SG,sustainability,2022/1/1,2022/12/31,2022,FY,official site,Keppel_2022_s.pdf,Singapore/Keppel/Keppel_2022_s.pdf,Y,none,Y,English,,SG_Keppel_2022_sustainability
+Keppel,SG,annual,2023/1/1,2023/12/31,2023,FY,official site,Keppel_2023_a.pdf,Singapore/Keppel/Keppel_2023_a.pdf,Y,none,Y,English,,SG_Keppel_2023_annual
+Keppel,SG,sustainability,2023/1/1,2023/12/31,2023,FY,official site,Keppel_2023_s.pdf,Singapore/Keppel/Keppel_2023_s.pdf,Y,none,Y,English,,SG_Keppel_2023_sustainability
+Keppel,SG,annual,2024/1/1,2024/12/31,2024,FY,official site,Keppel_2024_a.pdf,Singapore/Keppel/Keppel_2024_a.pdf,Y,none,Y,English,,SG_Keppel_2024_annual
+Keppel,SG,sustainability,2024/1/1,2024/12/31,2024,FY,official site,Keppel_2024_s.pdf,Singapore/Keppel/Keppel_2024_s.pdf,Y,none,Y,English,,SG_Keppel_2024_sustainability
+Sembcorp,SG,annual,2022/1/1,2022/12/31,2022,FY,official site,sembcorp_2022_a.pdf,Singapore/sembcorp/sembcorp_2022_a.pdf,Y,none,Y,English,,SG_Sembcorp_2022_annual
+Sembcorp,SG,sustainability,2022/1/1,2022/12/31,2022,FY,official site,sembcorp_2022_s.pdf,Singapore/sembcorp/sembcorp_2022_s.pdf,Y,none,Y,English,,SG_Sembcorp_2022_sustainability
+Sembcorp,SG,annual,2023/1/1,2023/12/31,2023,FY,official site,sembcorp_2023_a.pdf,Singapore/sembcorp/sembcorp_2023_a.pdf,Y,none,Y,English,,SG_Sembcorp_2023_annual
+Sembcorp,SG,sustainability,2023/1/1,2023/12/31,2023,FY,official site,sembcorp_2023_s.pdf,Singapore/sembcorp/sembcorp_2023_s.pdf,Y,none,Y,English,,SG_Sembcorp_2023_sustainability
+Sembcorp,SG,tcfd,2023/1/1,2023/12/31,2023,FY,official site,sembcorp_2023_TCFD.pdf,Singapore/sembcorp/sembcorp_2023_TCFD.pdf,Y,none,Y,English,,SG_Sembcorp_2023_tcfd
+Sembcorp,SG,annual,2024/1/1,2024/12/31,2024,FY,official site,sembcorp_2024_a.pdf,Singapore/sembcorp/sembcorp_2024_a.pdf,Y,none,Y,English,,SG_Sembcorp_2024_annual
+Sembcorp,SG,sustainability,2024/1/1,2024/12/31,2024,FY,official site,sembcorp_2024_s.pdf,Singapore/sembcorp/sembcorp_2024_s.pdf,Y,none,Y,English,,SG_Sembcorp_2024_sustainability
+Sembcorp,SG,tcfd,2024/1/1,2024/12/31,2024,FY,official site,sembcorp_2024_TCFD.pdf,Singapore/sembcorp/sembcorp_2024_TCFD.pdf,Y,none,Y,English,,SG_Sembcorp_2024_tcfd
+YTLPS,SG,sustainability,2021/7/1,2022/6/30,2022,FY,official site,YTLPS_2021_2022_s.pdf,Singapore/YTLPS/YTLPS_2021_2022_s.pdf,Y,none,Y,English,Bridging report,SG_YTLPS_2022_sustainability
+YTLPS,SG,sustainability,2022/7/1,2023/6/30,2023,FY,official site,YTLPS_2022_2023_s.pdf,Singapore/YTLPS/YTLPS_2022_2023_s.pdf,Y,none,Y,English,Full report,SG_YTLPS_2023_sustainability
+YTLPS,SG,sustainability,2023/7/1,2024/6/30,2024,FY,official site,YTLPS_2024_s.pdf,Singapore/YTLPS/YTLPS_2024_s.pdf,Y,none,Y,English,Full report,SG_YTLPS_2024_sustainability
